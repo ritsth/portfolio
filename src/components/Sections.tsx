@@ -32,10 +32,10 @@ export function About() {
             I grew up in <Highlight>Nepal</Highlight>{" "}and came to Denison
             University to study Computer Science and Mathematics. Somewhere
             between my first robot (it danced, sort of) and my first production
-            LLM system, building software went from a major to a habit I
-            can&apos;t put down.
+            LLM system, building software went from a major to a habit.
           </p>
           <p>
+            Right now, I'm a Data Engineer I at Aplos Data, where I create solutions for clients in Palantir Foundry.
             Last summer I interned at{" "}
             <span className="font-medium text-foreground">TransCore</span>,
             where my team built an AI customer-service chatbot built on open-source
